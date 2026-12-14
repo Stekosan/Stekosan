@@ -1,8 +1,3 @@
-# 💫 About Me:
-# Hi there! 👋 I'm Stephane,<br><br>
-
-🤝 I'm actively seeking collaborations with the data community on Machine Learning, Generative AI.<br><br>Looking forward to connecting with like-minded individuals and contributing to the exciting developments in the tech landscape.
-
 
 ## 🌐 Socials:
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/berhaultstephane/) 
